@@ -1,0 +1,126 @@
+{
+  "status": "ok",
+  "totalResults":12,
+  "articles": [
+    {
+      "source": { "id": null, "name": "BBC News" },
+      "author": null,
+      "title": "Teenage cricketer dies in Melbourne after being hit by ball...",
+      "description": "The 17-year-old was rushed to hospital...",
+      "url": "https://www.bbc.com/news/articles/c0rp0w5y0zko",
+      "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/12e2/live/aa4d3bc0-b51e-11f0-8a63-4fd0694dd952.jpg",
+      "publishedAt": "2025-10-29T23:18:57Z",
+      "content": "An Australian teenager has died..."
+    },
+    {
+      "source": { "id": null, "name": "BBC News" },
+      "author": null,
+      "title": "Australia waste 'simple' opportunities...",
+      "description": "Australia give Bangladesh numerous reprieves...",
+      "url": "https://www.bbc.com/sport/cricket/videos/ce3k12340zeo",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e654/live/bec74550-aa88-11f0-aa13-0b0479f6f42a.jpg",
+      "publishedAt": "2025-10-16T12:17:40Z",
+      "content": "Australia give Bangladesh..."
+    },
+    {
+      "source": { "id": null, "name": "BBC News" },
+      "author": "BBC Sport",
+      "title": "England legend Anderson receives knighthood",
+      "description": "James Anderson receives a knighthood...",
+      "url": "https://www.bbc.com/sport/cricket/articles/ce3kj1z0egyo",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/09b4/live/a16a5c60-b3ff-11f0-8c1c-ab1fe11583d1.jpg",
+      "publishedAt": "2025-10-28T13:40:03Z",
+      "content": "James Anderson, England's leading..."
+    },
+    {
+      "source": { "id": null, "name": "BBC News" },
+      "author": null,
+      "title": "Unbeaten Healy and Litchfield partnership...",
+      "description": "Alyssa Healy and Phoebe Litchfield's partnership...",
+      "url": "https://www.bbc.com/sport/cricket/videos/c07m9zx5g2vo",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/96c0/live/76ae9a60-aaa7-11f0-aa13-0b0479f6f42a.jpg",
+      "publishedAt": "2025-10-16T15:51:01Z",
+      "content": "I feel strong..."
+    },
+    {
+      "source": { "id": null, "name": "BBC News" },
+      "author": null,
+      "title": "Sri Lanka take four wickets in four balls...",
+      "description": "Sri Lanka captain Chamari Athapaththu...",
+      "url": "https://www.bbc.com/sport/cricket/videos/cj9718xk8v2o",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dd38/live/d713c4a0-addd-11f0-aa13-0b0479f6f42a.jpg",
+      "publishedAt": "2025-10-20T17:56:51Z",
+      "content": "Sri Lanka captain Chamari..."
+    },
+    {
+      "source": { "id": null, "name": "BBC News" },
+      "author": null,
+      "title": "'What a player' - Gardner hits brilliant century",
+      "description": "Ash Gardner finishes on 104 not out...",
+      "url": "https://www.bbc.com/sport/cricket/videos/c93dn227xn7o",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/336f/live/44808fd0-af61-11f0-aa13-0b0479f6f42a.jpg",
+      "publishedAt": "2025-10-22T16:18:35Z",
+      "content": "Watch the best shots..."
+    },
+    {
+      "source": { "id": null, "name": "BBC News" },
+      "author": null,
+      "title": "'What a performance!' - King takes seven wickets",
+      "description": "Alana King finishes with career-best figures...",
+      "url": "https://www.bbc.com/sport/cricket/videos/c2em3nj2eldo",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7395/live/bba74e00-b196-11f0-aa13-0b0479f6f42a.jpg",
+      "publishedAt": "2025-10-25T11:42:34Z",
+      "content": "Australia leg-spinner Alana King..."
+    },
+    {
+      "source": { "id": null, "name": "BBC News" },
+      "author": "Stephan Shemilt",
+      "title": "Anderson to extend playing career past age of 44",
+      "description": "England great James Anderson to extend career...",
+      "url": "https://www.bbc.com/sport/cricket/articles/cvgkx7gy9l2o",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3096/live/965ea840-aa8a-11f0-978a-a301e44bcdc7.jpg",
+      "publishedAt": "2025-10-16T12:28:23Z",
+      "content": "At the beginning of last season..."
+    },
+    {
+      "source": { "id": null, "name": "BBC News" },
+      "author": "BBC Sport",
+      "title": "Reinventing Football - five things fans would change",
+      "description": "BBC Sport asked football fans...",
+      "url": "https://www.bbc.com/sport/football/articles/cx2y3j1924xo",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9b48/live/cb307600-bf13-11f0-8456-eff94716b162.jpg",
+      "publishedAt": "2025-11-11T16:34:04Z",
+      "content": "Former England striker Ellen White..."
+    },
+    {
+      "source": { "id": null, "name": "BBC News" },
+      "author": null,
+      "title": "Small-town India to cricket World champions",
+      "description": "Many women in India's cricket World Cup team...",
+      "url": "https://www.bbc.com/news/articles/cr7mj287vkxo",
+      "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/4851/live/0793e3f0-baf2-11f0-b2a1-6f537f66f9aa.jpg",
+      "publishedAt": "2025-11-07T01:06:32Z",
+      "content": "Annesha GhoshSports Writer..."
+    },
+    {
+      "source": { "id": null, "name": "BBC News" },
+      "author": "Stephan Shemilt",
+      "title": "'Without 2002-03 there was no chance of 2005'",
+      "description": "How a run-filled tour of Australia...",
+      "url": "https://www.bbc.com/sport/cricket/articles/c5yl7g12jr8o",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/8904/live/f379a8f0-b344-11f0-ba75-093eca1ac29b.jpg",
+      "publishedAt": "2025-10-27T22:13:31Z",
+      "content": "Six months later, Vaughan..."
+    },
+    {
+      "source": { "id": null, "name": "BBC News" },
+      "author": "Mohsin Kamal",
+      "title": "Psychology and cricket - meet India's latest batting star",
+      "description": "How Pratika Rawal combined studies...",
+      "url": "https://www.bbc.com/sport/cricket/articles/cvgkllzrpgvo",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6f45/live/9ff8bbc0-a90e-11f0-92db-77261a15b9d2.jpg",
+      "publishedAt": "2025-10-18T07:28:04Z",
+      "content": "As Pratika moved up through the age groups..."
+    }
+  ]
+}
